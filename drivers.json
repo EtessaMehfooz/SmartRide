@@ -32,7 +32,7 @@
         "name": "Arham",
         "numberOfRidesCompleted": 0,
         "phone": "03001234567",
-        "vehicleType": "Rickshaw",
+        "vehicleType": "Car",
         "yearsOfExperience": 10
     },
     "john@driver.com": {
